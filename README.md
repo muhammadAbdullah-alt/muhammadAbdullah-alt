@@ -2,10 +2,6 @@
 
 <img src="./assets/banner.png" alt="Muhammad Abdullah — Full-Stack Web Developer" width="100%" />
 
-# Muhammad Abdullah
-
-**Full-Stack Web Developer · Lahore, Pakistan**
-
 Final-year BS Information Technology student building live web projects with JavaScript, React, Python and Django.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white)](https://profile-eight-opal.vercel.app/)
